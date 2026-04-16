@@ -1,0 +1,13 @@
+{
+  "name": "Flutter Test on Save",
+  "version": "1.0.0",
+  "description": "Run related Flutter tests when Dart source or test files are saved",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["lib/**/*.dart", "test/**/*.dart"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A Dart file was saved. Find and run the related tests for this file using minimal verbosity to avoid timeouts.\n\n- If it's a test file, run it directly: `flutter test <path> --reporter compact`\n- If it's a source file, find the matching test file under `test/` and run it: `flutter test test/<matching_path> --reporter compact`\n- If no matching test exists, report that and suggest creating one\n- Report pass/fail counts and any failures with their error messages"
+  }
+}

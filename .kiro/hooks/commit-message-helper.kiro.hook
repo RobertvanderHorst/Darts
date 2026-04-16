@@ -1,0 +1,12 @@
+{
+  "name": "Commit Message Helper",
+  "version": "1.0.0",
+  "description": "Generate a conventional commit message based on current git diff",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Generate a conventional commit message for the current changes:\n1. Run `git diff --staged` (and `git diff` if nothing staged) to see what changed\n2. Determine the commit type: feat, fix, docs, style, refactor, test, chore\n3. Identify the scope (e.g. scoring, camera, detection, ui)\n4. Write a concise message under 50 chars in imperative mood\n5. Add a short body if the change is complex\n6. Present the message and ask if the user wants to apply it with `git commit -m`"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Pubspec Security Check",
+  "version": "1.0.0",
+  "description": "Check for dependency issues when pubspec.yaml or pubspec.lock changes",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["pubspec.yaml", "pubspec.lock"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "pubspec.yaml or pubspec.lock was modified. Please:\n1. Run `flutter pub outdated` to check for outdated packages\n2. Check for any packages with known security issues\n3. Verify new dependencies are well-maintained and have active pub.dev scores\n4. Ensure dev_dependencies are not accidentally in dependencies\n5. Check that all added packages are actually used in the codebase\n6. Warn about any packages that require network access if this is an offline app"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Flutter Analyze on Save",
+  "version": "1.0.0",
+  "description": "Run dart analyze and dart format when Dart files are saved",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["**/*.dart"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A Dart file was saved. Please:\n1. Run `dart analyze` and report any warnings or errors\n2. Run `dart format --set-exit-if-changed .` to check formatting\n3. Fix any auto-fixable issues using `dart fix --apply`\n4. Report any remaining issues that need manual attention\n\nFocus only on the changed file and its direct dependencies. Use minimal output."
+  }
+}

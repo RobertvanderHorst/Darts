@@ -1,0 +1,7 @@
+targets:
+  $default:
+    builders:
+      riverpod_generator:
+        options:
+          # Use the default provider naming convention
+          provider_name_suffix: 'Provider'

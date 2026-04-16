@@ -1,0 +1,51 @@
+name: darts
+description: A Flutter darts app built with Riverpod.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+  flutter: '>=3.41.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^3.3.1
+  riverpod_annotation: ^4.0.1
+
+  # Navigation
+  go_router: ^16.2.0
+
+  # Immutable state
+  freezed_annotation: ^3.1.0
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+  # JSON annotations (runtime, used in generated code)
+  json_annotation: ^4.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code generation
+  build_runner: ^2.13.1
+  riverpod_generator: ^4.0.2
+  freezed: ^3.2.0
+
+  # JSON serialization (code generator only)
+  json_serializable: ^6.9.0
+
+  # Linting
+  flutter_lints: ^5.0.0
+
+  # Testing
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

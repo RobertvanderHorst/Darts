@@ -1,0 +1,12 @@
+{
+  "name": "Flutter Coverage Check",
+  "version": "1.0.0",
+  "description": "Run full test suite with coverage and report gaps",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Run the full Flutter test suite with coverage and report on gaps:\n1. Run `flutter test --coverage --reporter compact`\n2. Parse `coverage/lcov.info` to identify files below 80% coverage\n3. List the top 5 files with lowest coverage and suggest what tests to add\n4. Report overall coverage percentage\n5. Highlight any untested public API methods in the domain or data layers"
+  }
+}

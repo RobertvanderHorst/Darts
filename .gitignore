@@ -4,8 +4,8 @@
 .dart_tool/
 .packages
 build/
-# If you're building an application, you may want to check-in your pubspec.lock
-pubspec.lock
+# pubspec.lock should be committed for applications (not libraries)
+# pubspec.lock
 
 # Directory created by dartdoc
 # If you don't generate documentation locally you can remove this line.
@@ -27,3 +27,10 @@ doc/api/
 
 .flutter-plugins
 .flutter-plugins-dependencies
+
+# FVM SDK cache (keep .fvm/fvm_config.json in version control)
+.fvm/flutter_sdk
+.fvm/versions
+
+# FVM Version Cache
+.fvm/

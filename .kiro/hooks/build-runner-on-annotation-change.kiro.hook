@@ -1,0 +1,13 @@
+{
+  "name": "Build Runner on Annotation Change",
+  "version": "1.0.0",
+  "description": "Remind to run build_runner when files using code generation annotations are saved",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["lib/**/*.dart"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A Dart file was saved. Check if it contains code generation annotations (@riverpod, @freezed, @JsonSerializable, etc.).\n\n- If it does, run: `dart run build_runner build --delete-conflicting-outputs`\n- Report any build errors\n- If generated files (*.g.dart, *.freezed.dart) were updated, briefly summarize what changed\n- If no annotations are present, do nothing and stay silent"
+  }
+}
